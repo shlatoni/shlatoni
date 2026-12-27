@@ -30,6 +30,16 @@ I'm Mustafa, a Software Engineering student at Al Ain University. I enjoy develo
 | Development tools | NetBeans, Maven, Visual Studio Code, Android Studio |
 | Computer science fundamentals | Object-oriented programming, data structures, software engineering principles |
 
+## Public portfolio demonstrations
+
+These are separate AI-assisted portfolio implementations using fictional data, not original university submissions or production services. The linked READMEs document the implementation, testing and limitations.
+
+| Project | What it demonstrates | Verified results |
+| --- | --- | --- |
+| [Baylog Workshop](https://github.com/shlatoni/baylog-workshop) | Node.js, HTML/CSS/JavaScript, SQLite persistence, parameterized SQL and workshop state transitions | 9/9 Node tests (26 Dec 2026); earlier Chromium smoke checks |
+| [Airport Parking Fee Testing](https://github.com/shlatoni/airport-parking-fee-testing) | Java and JUnit 4 boundary-value tests for a fictional parking tariff | 21/21 direct JUnit tests (26 Dec 2026); 18/18 earlier Maven run |
+| [Dispatch Queue](https://github.com/shlatoni/dispatch-queue) | Java data structures, ordered priorities, indexed cancellation and undo | 28/28 standalone Java checks (26 Dec 2026) |
+
 ## Selected academic projects
 
 ### 01 · Airport Parking Fee Calculator — Unit Testing
@@ -52,7 +62,7 @@ Connected four application screens using a navigation drawer. Implemented input 
 
 Participated in a university team's review of a software quality assurance plan. Identified conflicting response time requirements and recommended improvements to test reproducibility and backup verification.
 
-*These are completed academic projects. Source code and university reports are not published here at this time.*
+*These entries describe academic contributions. Original coursework and university reports are not published; the separate public portfolio demonstrations above preserve the distinction.*
 
 ## Professional interests
 
