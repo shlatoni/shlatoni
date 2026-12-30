@@ -30,6 +30,13 @@ I'm Mustafa, a Software Engineering student at Al Ain University. I enjoy develo
 | Development tools | NetBeans, Maven, Visual Studio Code, Android Studio |
 | Computer science fundamentals | Object-oriented programming, data structures, software engineering principles |
 
+## Skill assessment certificates — HackerRank
+
+- [SQL (Advanced)](https://www.hackerrank.com/certificates/2dd9aba84681) — issued 30 December 2026
+- [SQL (Intermediate)](https://www.hackerrank.com/certificates/ccbb358fc407) — issued 30 December 2026
+
+
+
 ## Public portfolio demonstrations
 
 These are separate AI-assisted portfolio implementations using fictional data, not original university submissions or production services. The linked READMEs document the implementation, testing and limitations.
